@@ -18,3 +18,6 @@ python3 ./userdelete.py -f users.csv
 
 Date Create: 12-3-2026
 Users Tested: Rider68 & TK on Discord
+
+Deployv3.py
+is a automation script that deployes VM's based on a user categorization (generic/cyber)
